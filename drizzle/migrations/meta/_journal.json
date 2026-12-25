@@ -8,6 +8,13 @@
       "when": 1791775170390,
       "tag": "0000_workspace_member_policies",
       "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1798237863165,
+      "tag": "0001_bind_files_to_uploaders_and_authorized_sharing",
+      "breakpoints": true
     }
   ]
 }

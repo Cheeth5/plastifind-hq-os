@@ -2300,6 +2300,10 @@ export type Database = {
       [_ in never]: never
     }
     Functions: {
+      can_read_shared_file: {
+        Args: { file_owner: string; file_path: string }
+        Returns: boolean
+      }
       has_permission: {
         Args: { _permission: string; _user_id: string }
         Returns: boolean
